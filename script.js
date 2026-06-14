@@ -5,11 +5,11 @@ const seconds = document.getElementById('seconds');
 
 const currentDate = new Date().getFullYear();
 
-const newDeadLine = new Date(`April 27 2027 00:00:00` );
+const newDeadLine = new Date(`April 24 2024 00:00:00` );
 
 //Update coundtdown time
 function updateCountdown() {
-    const curgitrentTime = new Date();
+    const currentTime = new Date();
     const diff = newDeadLine - currentTime;
 
     const d = Math.floor(diff / 1000 / 60 / 60 / 24);
